@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Polavaram Village Portal</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      width: 100%;
+      min-height: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100vh;
+      background: #f1f7ef;
+      font-family: Arial, sans-serif;
+    }
+
+    .homepage {
+      position: relative;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .homepage img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .hotspot {
+      position: absolute;
+      display: block;
+      z-index: 2;
+      border-radius: 12px;
+      cursor: pointer;
+      background: transparent;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    /* Check Resolution Status */
+    .status-button {
+      left: 9%;
+      top: 81.5%;
+      width: 39%;
+      height: 11.5%;
+    }
+
+    /* Register Complaint */
+    .register-button {
+      left: 49.5%;
+      top: 81.5%;
+      width: 41%;
+      height: 11.5%;
+    }
+
+    /* Keyboard accessibility */
+    .hotspot:focus-visible {
+      outline: 3px solid #ffcc00;
+      outline-offset: 2px;
+    }
+
+    /* Mobile screens */
+    @media screen and (max-width: 600px) {
+      body {
+        background: #f1f7ef;
+      }
+
+      .homepage {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .homepage img {
+        width: 100%;
+        height: auto;
+      }
+
+      .hotspot {
+        border-radius: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="homepage">
+
+    <img
+      src="./homepage-design.png"
+      alt="Polavaram Village Grievance and Development Management Portal">
+
+    <!-- Only the bottom two buttons are active -->
+
+    <a
+      class="hotspot status-button"
+      href="https://script.google.com/macros/s/AKfycbxj_oex25cJ6lkiKX4XDfEisVcsTaId3U8iCRzldvayP9H7seSTAwNnhxfPmB1Lbe4Vvw/exec?page=status"
+      aria-label="Check Resolution Status"
+      title="Check Resolution Status">
+    </a>
+
+    <a
+      class="hotspot register-button"
+      href="https://script.google.com/macros/s/AKfycbxj_oex25cJ6lkiKX4XDfEisVcsTaId3U8iCRzldvayP9H7seSTAwNnhxfPmB1Lbe4Vvw/exec"
+      aria-label="Register Complaint"
+      title="Register Complaint">
+    </a>
+
+  </main>
+
+</body>
+</html>
